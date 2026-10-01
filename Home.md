@@ -1,1 +1,1 @@
-Welcome to the framework wiki!
+Welcome to Celestial-Uprising's development wiki!
