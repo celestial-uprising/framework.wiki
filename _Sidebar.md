@@ -1,4 +1,5 @@
 - Install / Rebase Guide [[installation]]
+- Getting Started [[getting-started]]
 - Structure / Build-flow [[map-general]]
 - Rust Tools [[rust-tools]]
 - Philosophy [[cult-info]]
