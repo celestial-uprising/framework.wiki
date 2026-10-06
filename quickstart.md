@@ -29,13 +29,16 @@ sudo dd if=${PATH_TO_DOWNLOADED_ISO} of=${PATH_TO_USB} bs=4M status=progress
 - Rebase to an *UNSIGNED* version of the selected spin of Celestial-Uprising:
 
 ```sh
-sudo INSERT REBASE SCRIPT HERE !!!!!
+sudo rpm-ostree rebase ostree-unverified-registry:ghcr.io/celestial-uprising/${IMAGE_NAME}:latest
+
+sudo reboot
 ```
 
 - and reboot into the *UNSIGNED* system:
 
 ```sh
-sudo systemctl reboot
+sudo rpm-ostree rebase ostree-image-signed:docker://ghcr.io/celestial-uprising/${IMAGE_NAME}:latest
+sudo reboot
 ```
 
 ## *Stage 3*
