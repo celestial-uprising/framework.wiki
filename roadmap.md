@@ -8,3 +8,4 @@
 - [x] configure niri
 - [ ] configure waybar
 - [ ] configure fuzzel
+- [ ] add lazyvim to recipe
